@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e0f7f5">
+<title>旅行 · Tian Tan</title>
+<meta name="description" content="Tian Tan 的个人主页。亚利桑那大学计算机科学博士生，研究如何通过预训练、后训练和上下文学习提升大语言模型对复杂语义的理解。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="旅行 · Tian Tan">
+<meta property="og:description" content="Tian Tan 的个人主页。亚利桑那大学计算机科学博士生，研究如何通过预训练、后训练和上下文学习提升大语言模型对复杂语义的理解。">
+<link rel="icon" type="image/svg+xml" href="../assets/cactus.svg">
+<link rel="alternate" hreflang="en" href="../travel.html">
+<link rel="preload" href="../assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/main.js"></script>
+<link rel="stylesheet" href="../assets/travel.css">
+<script defer src="../assets/atlas/d3-array.min.js"></script>
+<script defer src="../assets/atlas/d3-geo.min.js"></script>
+<script defer src="../assets/atlas/topojson.min.js"></script>
+<script defer src="../assets/atlas/map.js"></script>
+<script defer src="../assets/places.js"></script>
+<script defer src="../assets/photo-credits.js"></script>
+<script defer src="../assets/sun.js"></script>
+<script defer src="../assets/globe.js"></script>
+</head>
+<body class="inside">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="header-in">
+    <a class="brand" href="index.html"><img alt="" width="38" height="45" src="../assets/cactus.svg">Tian Tan</a>
+    <nav aria-label="主导航" id="nav"><a href="index.html">首页</a>
+<a href="about.html">关于我</a>
+<a href="news.html">动态</a>
+<a href="publications.html">论文</a>
+<a href="industry.html">工业界经历</a>
+<a href="travel.html" aria-current="page">旅行</a></nav>
+    <a class="lang" lang="en" hreflang="en" href="../travel.html"><svg aria-hidden="true" class="icon i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>EN</a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="nav" aria-label="导航菜单"><svg aria-hidden="true" class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg aria-hidden="true" class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  </div></header>
+<main id="main"><div class="atlas-page" data-photo-root="../assets/travel/">
+    <div class="travel-layout">
+      <div class="travel-title"><h1 class="page-title"><span>旅行<svg aria-hidden="true" viewBox="0 0 320 22" class="swoosh" preserveAspectRatio="none"><path fill="#f7b640" d="M1 17C39 4 125-2 202 2c71 3 104 7 117 14 1 1-1 3-5 2C232 7 120 4 6 21c-4 .3-7-1-5-4Z"/><path d="M35 19Q169 0 291 19" stroke="#f7b640" stroke-linecap="round" stroke-width="2" fill="none"/></svg></span><svg aria-hidden="true" class="plane" viewBox="0 0 192 130" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M4 122C38 109 87 94 93 67 99 40 55 48 64 76 74 103 125 74 147 36" stroke="#39837e" stroke-width="1.8" stroke-dasharray="5 7"/>
+ <g stroke="#215750" stroke-width="2.1"><path d="m119 22 67-17-23 48-14-18-12 7 1-14Z" fill="#fffdf5"/><path d="m138 28 48-23-37 30-12 7Z" fill="#8ecfc4"/><path d="m149 35 14 18"/></g></svg></h1>
+        <p id="travel-help">拖动地球，点选金色亮点或下方的地点，打开一张旅行明信片。</p>
+      </div>
+      <section class="atlas" aria-label="互动旅行地球">
+        <div class="stage">
+          <div class="compass" aria-hidden="true"><span>N</span>
+            <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="20" fill="none" stroke="currentColor" stroke-dasharray="1 2"/><path d="M26 2 32 26H20Z" fill="#e27a50"/><path d="M26 50 20 26H32Z" fill="currentColor"/><circle cx="26" cy="26" r="2.7" fill="white" stroke="currentColor"/></svg>
+          </div>
+          <div class="map-zone">
+            <canvas tabindex="0" role="img" aria-describedby="travel-help" aria-label="显示实时昼夜的地球。用方向键旋转，加减键缩放。"></canvas>
+            <div class="map-points"></div>
+            <div class="location-tip" hidden></div>
+            <div class="travel-photo" hidden>
+              <button class="dismiss" type="button" aria-label="关闭明信片"><svg aria-hidden="true" class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+              <a class="photo-link" target="_blank" rel="noopener"><img alt=""></a>
+              <p class="photo-name"></p>
+              <p class="coordinates"></p>
+              <div class="photo-author"></div>
+            </div>
+          </div>
+          <div class="map-tools">
+            <button type="button" id="plus" aria-label="放大" title="放大"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+            <button type="button" id="minus" aria-label="缩小" title="缩小"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+            <button type="button" id="reset" aria-label="重置地球" title="重置地球"><svg aria-hidden="true" class="icon i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg></button>
+          </div>
+        </div>
+        <div class="map-legend"><span class="day"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.7" fill="#ffd769"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.8 1.8m12.4 12.4L20 20M4 20l1.8-1.8M18.2 5.8 20 4"/></svg>白天</span><span class="night"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path fill="#b0c7e2" d="M13 2.5a9.6 9.6 0 1 0 8.4 13.9A10 10 0 0 1 13 2.5Z"/></svg>夜晚</span><time id="current-time"></time></div>
+      </section>
+      <section class="directory" aria-label="我的足迹">
+        <div class="search-line">
+          <label class="place-search"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.9"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="搜索地点" placeholder="搜索地点" autocomplete="off"></label>
+          <span class="place-count" aria-live="polite"></span>
+        </div>
+        <ul class="place-list"></ul>
+        <p class="empty" hidden>没有找到匹配的地点，试试其他城市或地区。</p>
+      </section>
+    </div>
+    <noscript>请启用 JavaScript 以旋转地球并查看照片。</noscript>
+  </div></main>
+<footer><div class="wrap foot">
+    <span><img alt="" src="../assets/cactus.svg" width="23" height="30">© 2026 Tian Tan</span>
+    <a href="mailto:tiantan012@gmail.com"><svg aria-hidden="true" class="icon i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1.6" y="4" width="20.8" height="16" rx="2.7" fill="currentColor" stroke="none"/><path d="m3.2 6.3 7.5 5.9a2 2 0 0 0 2.6 0l7.5-5.9" stroke="var(--cutout,#edfbf9)" stroke-width="1.6"/></svg>tiantan012@gmail.com</a>
+  </div></footer>
+</body></html>
