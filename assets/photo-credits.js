@@ -132,5 +132,61 @@ window.photoCredits={
     "source": "https://commons.wikimedia.org/wiki/File:La_Jolla,_San_Diego.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "hong-kong.webp": {
+    "title": "Hong Kong, Part 2 - HongKong8652",
+    "author": "lumoplank",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong%2C_Part_2_-_HongKong8652.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "loudi.webp": {
+    "title": "湖南紫鹊界",
+    "author": "liuzr99",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8D%97%E7%B4%AB%E9%B9%8A%E7%95%8C_%2826320882746%29.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "hualien.webp": {
+    "title": "Qixingtan Beach, Taiwan",
+    "author": "Artemas Liu",
+    "source": "https://commons.wikimedia.org/wiki/File:Qixingtan_Beach%2C_Taiwan.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "taipei.webp": {
+    "title": "Taipei, assorted - TaipeiCityscapes4964",
+    "author": "lumoplank",
+    "source": "https://commons.wikimedia.org/wiki/File:Taipei%2C_assorted_-_TaipeiCityscapes4964.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "ottawa.webp": {
+    "title": "Parliament Hill, as viewed from Gatineau at sunset",
+    "author": "Brad Brandt",
+    "source": "https://commons.wikimedia.org/wiki/File:Parliament_Hill%2C_as_viewed_from_Gatineau_at_sunset.JPG",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "zhanjiang.webp": {
+    "title": "湛江海灣大橋夜景",
+    "author": "PÑēüḾôňïę1357",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B9%9B%E6%B1%9F%E6%B5%B7%E7%81%A3%E5%A4%A7%E6%A9%8B%E5%A4%9C%E6%99%AF.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "beijing.webp": {
+    "title": "Temple of Heaven, Beijing - February 2024",
+    "author": "Lloyd Tudor",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven%2C_Beijing_-_February_2024.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "shanghai.webp": {
+    "title": "Pudong skyline at dusk",
+    "author": "Lloyd Tudor",
+    "source": "https://commons.wikimedia.org/wiki/File:Pudong_skyline_at_dusk.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 };

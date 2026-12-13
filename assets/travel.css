@@ -60,6 +60,7 @@
 .place-row[aria-pressed=true]{background:#d9f1e9}
 .place-row[aria-pressed=true] b{color:var(--teal)}
 .place-row img{width:4.2rem;height:3.07rem;object-fit:cover;border-radius:.3rem;flex:none}
+.atlas-page img[src$="/taipei.webp"]{object-position:center top}
 .place-row b{display:block;font-size:1.05rem;color:var(--dark);font-weight:680}
 .place-row small{display:block;font-size:.88rem;color:var(--muted);margin-top:.15rem}
 .local-clock{font-size:.95rem;letter-spacing:.01em;flex:none;margin-left:auto;font-variant-numeric:tabular-nums;font-weight:520}
