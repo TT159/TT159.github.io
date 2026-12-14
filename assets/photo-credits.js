@@ -1,5 +1,19 @@
 // Travel reference photographs. Keys are image filenames.
 window.photoCredits={
+  "kenting.webp": {
+    "title": "Sail Rock, Kenting National Park",
+    "author": "zong zhe li",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenting_National_Park-Zong_Zhe_Li-1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "white-mountains.webp": {
+    "title": "Kancamagus Highway October 2021 HDR",
+    "author": "King of Hearts",
+    "source": "https://commons.wikimedia.org/wiki/File:Kancamagus_Highway_October_2021_HDR.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "macau.webp": {
     "title": "Macau - Skyline",
     "author": "kewl.lu",

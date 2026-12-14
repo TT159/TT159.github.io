@@ -2,6 +2,8 @@
 // Photo paths are relative to assets/travel/. Use a new filename for a personal photo.
 // lat = latitude, lon = longitude. Negative values mean south or west. Use an IANA time zone.
 window.travelPlaces = [
+  { id:"kenting", en:"Kenting", zh:"垦丁", area:["Pingtung, Taiwan","台湾屏东"], lat:21.94833, lon:120.77975, zone:"Asia/Taipei", photo:"kenting.webp", keywords:"台湾垦丁 臺灣墾丁 台灣墾丁 屏東 恆春 恒春 Kending Hengchun Kenting National Park" },
+  { id:"white-mountains", en:"White Mountains", zh:"白山山脉", area:["New Hampshire, USA","美国新罕布什尔州"], lat:44.27, lon:-71.30, zone:"America/New_York", photo:"white-mountains.webp", regional:true, keywords:"White Mountains NH White Mountains, New Hampshire White Mountain National Forest 新罕布什尔州白山 新罕布什尔州的白山 白山山脈 新罕布夏州" },
   { id:"hong-kong", en:"Hong Kong", zh:"香港", area:["China","中国"], lat:22.2783, lon:114.1747, zone:"Asia/Hong_Kong", photo:"hong-kong.webp", keywords:"Hongkong HK 香港特别行政区" },
   { id:"loudi", en:"Loudi", zh:"娄底", area:["Hunan, China","中国湖南"], lat:27.7344, lon:111.9944, zone:"Asia/Shanghai", photo:"loudi.webp", keywords:"湖南娄底 婁底 Lou Di" },
   { id:"hualien", en:"Hualien", zh:"花莲", area:["Taiwan","台湾"], lat:23.9769, lon:121.6044, zone:"Asia/Taipei", photo:"hualien.webp", keywords:"台湾花莲 臺灣花蓮 台灣花蓮 Hualian" },
