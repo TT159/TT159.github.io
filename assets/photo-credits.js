@@ -1,5 +1,54 @@
 // Travel reference photographs. Keys are image filenames.
 window.photoCredits={
+  "qujing.webp": {
+    "title": "Canola field in Luoping",
+    "author": "Fanghong",
+    "source": "https://commons.wikimedia.org/wiki/File:Canola_field_in_Luoping.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "zunyi.webp": {
+    "title": "Hailongtun Tusi Fortress (54395025213)",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:Hailongtun_Tusi_Fortress_(54395025213).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "huaihua.webp": {
+    "title": "Wind-rain Bridge, Zhijiang County, Hunan, China",
+    "author": "云中君",
+    "source": "https://commons.wikimedia.org/wiki/File:Wind-rain_Bridge,_Zhijiang_County,_Hunan,_China.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"
+  },
+  "miami.webp": {
+    "title": "Miami - Skyline from Harbor",
+    "author": "P. Hughes",
+    "source": "https://commons.wikimedia.org/wiki/File:Miami_-_Skyline_from_Harbor.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sanya.webp": {
+    "title": "三亞灣日落4",
+    "author": "Kitabc12345",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E4%BA%9E%E7%81%A3%E6%97%A5%E8%90%BD4.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "rhode-island.webp": {
+    "title": "Dawn, Beavertail Lighthouse, RI",
+    "author": "Timothy Burling",
+    "source": "https://commons.wikimedia.org/wiki/File:Dawn%2C_Beavertail_Lighthouse%2C_RI_(8687634658).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "manchester-by-the-sea.webp": {
+    "title": "Eaglehead (Manchester-by-the-Sea)",
+    "author": "Rizka",
+    "source": "https://commons.wikimedia.org/wiki/File:Eaglehead_(Manchester-by-the-Sea).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "kenting.webp": {
     "title": "Sail Rock, Kenting National Park",
     "author": "zong zhe li",

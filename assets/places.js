@@ -2,6 +2,13 @@
 // Photo paths are relative to assets/travel/. Use a new filename for a personal photo.
 // lat = latitude, lon = longitude. Negative values mean south or west. Use an IANA time zone.
 window.travelPlaces = [
+  { id:"qujing", en:"Qujing", zh:"曲靖", area:["Yunnan, China","中国云南"], lat:25.48333, lon:103.78333, zone:"Asia/Shanghai", photo:"qujing.webp", keywords:"云南曲靖 雲南曲靖 Qu Jing" },
+  { id:"zunyi", en:"Zunyi", zh:"遵义", area:["Guizhou, China","中国贵州"], lat:27.68667, lon:106.90722, zone:"Asia/Shanghai", photo:"zunyi.webp", keywords:"贵州遵义 貴州遵義 Zun Yi" },
+  { id:"huaihua", en:"Huaihua", zh:"怀化", area:["Hunan, China","中国湖南"], lat:27.5608, lon:109.9856, zone:"Asia/Shanghai", photo:"huaihua.webp", keywords:"湖南怀化 湖南懷化 Huai Hua" },
+  { id:"miami", en:"Miami", zh:"迈阿密", area:["Florida, USA","美国佛罗里达州"], lat:25.77523, lon:-80.20881, zone:"America/New_York", photo:"miami.webp", keywords:"佛州迈阿密 佛罗里达州迈阿密 邁阿密 Miami FL" },
+  { id:"sanya", en:"Sanya", zh:"三亚", area:["Hainan, China","中国海南"], lat:18.25435, lon:109.50947, zone:"Asia/Shanghai", photo:"sanya.webp", keywords:"海南三亚 海南三亞 San Ya" },
+  { id:"rhode-island", en:"Rhode Island", zh:"罗德岛州", area:["United States","美国"], lat:41.75038, lon:-71.49978, zone:"America/New_York", photo:"rhode-island.webp", regional:true, keywords:"美国罗德岛 羅德島州 罗得岛 羅得島 RI USA" },
+  { id:"manchester-by-the-sea", en:"Manchester-by-the-Sea", zh:"海边的曼彻斯特", area:["Massachusetts, USA","美国马萨诸塞州"], lat:42.57787, lon:-70.76894, zone:"America/New_York", photo:"manchester-by-the-sea.webp", keywords:"Manchester by the Sea Manchester MA 海邊的曼徹斯特 滨海曼彻斯特 曼彻斯特滨海镇" },
   { id:"kenting", en:"Kenting", zh:"垦丁", area:["Pingtung, Taiwan","台湾屏东"], lat:21.94833, lon:120.77975, zone:"Asia/Taipei", photo:"kenting.webp", keywords:"台湾垦丁 臺灣墾丁 台灣墾丁 屏東 恆春 恒春 Kending Hengchun Kenting National Park" },
   { id:"white-mountains", en:"White Mountains", zh:"白山山脉", area:["New Hampshire, USA","美国新罕布什尔州"], lat:44.27, lon:-71.30, zone:"America/New_York", photo:"white-mountains.webp", regional:true, keywords:"White Mountains NH White Mountains, New Hampshire White Mountain National Forest 新罕布什尔州白山 新罕布什尔州的白山 白山山脈 新罕布夏州" },
   { id:"hong-kong", en:"Hong Kong", zh:"香港", area:["China","中国"], lat:22.2783, lon:114.1747, zone:"Asia/Hong_Kong", photo:"hong-kong.webp", keywords:"Hongkong HK 香港特别行政区" },

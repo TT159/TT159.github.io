@@ -40,6 +40,7 @@
 .photo-link{display:block;cursor:zoom-in}
 .photo-link img{aspect-ratio:1.67;object-fit:cover;width:100%}
 .photo-name{font:600 1.5rem/1.2 var(--title);color:var(--dark);margin-top:.5rem}
+.photo-name,.place-row b{text-wrap:balance}
 .coordinates,.photo-author{font-size:.82rem;line-height:1.45;color:var(--muted)}
 .coordinates{margin-top:.16rem;font-variant-numeric:tabular-nums}
 .photo-author{font-size:.775rem;margin-top:.16rem}
