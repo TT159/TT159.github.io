@@ -1,5 +1,33 @@
 // Travel reference photographs. Keys are image filenames.
 window.photoCredits={
+  "istanbul.webp": {
+    "title": "Hagia Sophia Istanbul Old City, Turkey",
+    "author": "emre ergen",
+    "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Istanbul_Old_City%2C_Turkey_(Unsplash).jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "seoul.webp": {
+    "title": "Red sky over Seoul along with Lotte World",
+    "author": "dlducks123",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_sky_over_Seoul_along_with_Lotte_World.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "page.webp": {
+    "title": "Horseshoe Bend in AZ",
+    "author": "Jeff Hollett",
+    "source": "https://commons.wikimedia.org/wiki/File:Horseshoe_Bend_in_AZ_-_Flickr_-_jhvanwa.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "stowe.webp": {
+    "title": "Ground view of Stowe Mountain Resort's Mount Mansfield",
+    "author": "Ruskedia23",
+    "source": "https://commons.wikimedia.org/wiki/File:Ground_view_of_Stowe_Mountain_Resort%27s_Mount_Mansfield.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
   "qujing.webp": {
     "title": "Canola field in Luoping",
     "author": "Fanghong",

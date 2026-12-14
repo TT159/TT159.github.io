@@ -9,7 +9,7 @@
     time: new Intl.DateTimeFormat('en-GB',{timeZone:p.zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
   }));
   const label = p => p.area[zh?1:0];
-  const byId = id => places.find(p=>p.id===id);
+  const byId = id => places.find(p=>p.id===id || p.aliases?.includes(id));
   const zone = $('.map-zone'), canvas = $('canvas'), ctx = canvas.getContext('2d');
   const list = $('.place-list'), search = $('.place-search input');
   const card = $('.travel-photo'), tip = $('.location-tip');

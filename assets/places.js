@@ -2,6 +2,10 @@
 // Photo paths are relative to assets/travel/. Use a new filename for a personal photo.
 // lat = latitude, lon = longitude. Negative values mean south or west. Use an IANA time zone.
 window.travelPlaces = [
+  { id:"istanbul", aliases:["turkey"], en:"Istanbul", zh:"伊斯坦布尔", area:["Türkiye","土耳其"], lat:41.01384, lon:28.94966, zone:"Europe/Istanbul", photo:"istanbul.webp", keywords:"Turkey İstanbul Istanbul Turkey 土耳其伊斯坦布尔 伊斯坦堡 伊斯坦布爾" },
+  { id:"seoul", en:"Seoul", zh:"首尔", area:["South Korea","韩国"], lat:37.5665, lon:126.9780, zone:"Asia/Seoul", photo:"seoul.webp", keywords:"韩国首尔 韓國首爾 서울 漢城 汉城 Seoul Korea" },
+  { id:"page", en:"Page", zh:"佩吉", area:["Arizona, USA","美国亚利桑那州"], lat:36.91472, lon:-111.45583, zone:"America/Phoenix", photo:"page.webp", keywords:"Page AZ Page Arizona Page, Arizona Horseshoe Bend 马蹄湾 馬蹄灣 亚利桑那州佩吉 亚利桑那州Page 佩吉市 佩奇" },
+  { id:"stowe", aliases:["vermont","stowe-mountain-resort"], en:"Stowe Mountain Resort", zh:"斯托山滑雪度假村", area:["Vermont, USA","美国佛蒙特州"], lat:44.53013, lon:-72.78671, zone:"America/New_York", photo:"stowe.webp", keywords:"Stowe VT Stowe Vermont Stwowe Mountain Resort 斯托山度假村 斯托滑雪场 斯托山滑雪場 佛蒙特州斯托" },
   { id:"qujing", en:"Qujing", zh:"曲靖", area:["Yunnan, China","中国云南"], lat:25.48333, lon:103.78333, zone:"Asia/Shanghai", photo:"qujing.webp", keywords:"云南曲靖 雲南曲靖 Qu Jing" },
   { id:"zunyi", en:"Zunyi", zh:"遵义", area:["Guizhou, China","中国贵州"], lat:27.68667, lon:106.90722, zone:"Asia/Shanghai", photo:"zunyi.webp", keywords:"贵州遵义 貴州遵義 Zun Yi" },
   { id:"huaihua", en:"Huaihua", zh:"怀化", area:["Hunan, China","中国湖南"], lat:27.5608, lon:109.9856, zone:"Asia/Shanghai", photo:"huaihua.webp", keywords:"湖南怀化 湖南懷化 Huai Hua" },
@@ -26,7 +30,6 @@ window.travelPlaces = [
   { id:"new-york", en:"New York City", zh:"纽约", area:["New York, USA","美国纽约州"], lat:40.7128, lon:-74.0060, zone:"America/New_York", photo:"new-york.webp" },
   { id:"washington", en:"Washington, D.C.", zh:"华盛顿特区", area:["United States","美国"], lat:38.9072, lon:-77.0369, zone:"America/New_York", photo:"washington.webp" },
   { id:"portland", en:"Portland", zh:"波特兰", area:["Maine, USA","美国缅因州"], lat:43.6591, lon:-70.2568, zone:"America/New_York", photo:"portland.webp" },
-  { id:"vermont", en:"Vermont", zh:"佛蒙特州", area:["United States","美国"], lat:44.075, lon:-72.65, zone:"America/New_York", photo:"vermont.webp", regional:true },
   { id:"dallas", en:"Dallas", zh:"达拉斯", area:["Texas, USA","美国得克萨斯州"], lat:32.7767, lon:-96.7970, zone:"America/Chicago", photo:"dallas.webp" },
   { id:"los-angeles", en:"Los Angeles", zh:"洛杉矶", area:["California, USA","美国加利福尼亚州"], lat:34.0522, lon:-118.2437, zone:"America/Los_Angeles", photo:"los-angeles.webp" },
   { id:"san-francisco", en:"San Francisco", zh:"旧金山", area:["California, USA","美国加利福尼亚州"], lat:37.7749, lon:-122.4194, zone:"America/Los_Angeles", photo:"san-francisco.webp" },
@@ -35,7 +38,6 @@ window.travelPlaces = [
   { id:"phoenix", en:"Phoenix", zh:"凤凰城", area:["Arizona, USA","美国亚利桑那州"], lat:33.4484, lon:-112.0740, zone:"America/Phoenix", photo:"phoenix.webp" },
   { id:"budapest", en:"Budapest", zh:"布达佩斯", area:["Hungary","匈牙利"], lat:47.4979, lon:19.0402, zone:"Europe/Budapest", photo:"budapest.webp" },
   { id:"london", en:"London", zh:"伦敦", area:["United Kingdom","英国"], lat:51.5074, lon:-0.1278, zone:"Europe/London", photo:"london.webp" },
-  { id:"turkey", en:"Türkiye", zh:"土耳其", area:["Europe & Asia","欧亚交界"], lat:39, lon:35, zone:"Europe/Istanbul", photo:"turkey.webp", regional:true, keywords:"Turkey" },
   { id:"tokyo", en:"Tokyo", zh:"东京", area:["Japan","日本"], lat:35.6762, lon:139.6503, zone:"Asia/Tokyo", photo:"tokyo.webp" },
   { id:"incheon", en:"Incheon", zh:"仁川", area:["South Korea","韩国"], lat:37.4563, lon:126.7052, zone:"Asia/Seoul", photo:"incheon.webp" }
 ];
