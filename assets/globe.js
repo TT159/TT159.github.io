@@ -6,8 +6,7 @@
   const root = $('.atlas-page').dataset.photoRoot;
   const places = window.travelPlaces.map(p => ({
     ...p, name: txt(p.en,p.zh), coord:[p.lon,p.lat],
-    time: new Intl.DateTimeFormat('en-GB',{timeZone:p.zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}),
-    credit: window.photoCredits[p.photo]
+    time: new Intl.DateTimeFormat('en-GB',{timeZone:p.zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
   }));
   const label = p => p.area[zh?1:0];
   const byId = id => places.find(p=>p.id===id);
@@ -46,24 +45,6 @@
     node.textContent=text;
     parent.append(node);
     return node;
-  }
-  function link(el,url,name) {
-    const a=make('a',el,'',name);
-    a.href=url;
-    a.rel='noopener noreferrer';
-    a.target='_blank';
-    return a;
-  }
-  function addCredit(el,p) {
-    el.replaceChildren();
-    const c=p.credit;
-    if (!c) {
-      if (p.caption) el.textContent=Array.isArray(p.caption)?txt(...p.caption):p.caption;
-      return;
-    }
-    link(el,c.source,c.author).title=c.title+txt(' · Resized and converted to WebP',' · 已缩小并转换为 WebP');
-    el.append(' · ');
-    link(el,c.licenseUrl,c.license);
   }
   for(const p of places) {
     p.li=make('li',list);
@@ -286,11 +267,16 @@
     }
     const photo=card.querySelector('img');
     photo.src=root+p.photo;
-    photo.alt=p.name+' · '+(p.credit?.title||label(p));
+    photo.alt=p.name+' · '+label(p);
     $('.photo-link').href=photo.src;
     $('.photo-name').textContent=p.name;
     $('.coordinates').textContent=coordinates(p);
-    addCredit($('.photo-author'),p);
+    const caption=card.querySelector('.photo-caption');
+    if(caption){
+      const value=Array.isArray(p.caption)?txt(...p.caption):p.caption;
+      caption.textContent=(value||'').trim();
+      caption.hidden=!caption.textContent;
+    }
     if(mobile.matches&&fromList) $('.stage').scrollIntoView({block:'center',behavior:prefs.matches?'instant':'smooth'});
     moveTo(selectedView(p),()=>{
       if(selected!==p)return;
